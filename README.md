@@ -24,7 +24,7 @@
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="28%" alt="Animated illustration of a developer at work" />
 
-I'm **Ganesh**, a **Platform Engineer at [Flid AI](https://flid.ai/)** in Mumbai, India. I build agent-native products and the platforms that ship them, above all **[Alloy Catalog](https://alloycatalog.com/)**: a Rust catalog and search platform for engineering data (CAD files, ERP and documents) that runs on NixOS for enterprise customers, with an MCP server so AI agents can search it too. I also build **[Rowlace](https://rowlace.com/)**, one place for a company's internal apps on data it keeps, and the rest of the stack around both: release and deploy pipelines, production monitoring, and the agent workflows that write and review much of the code.
+I'm **Ganesh**, a **Platform Engineer at [Flid AI](https://flid.ai/)** in Mumbai, India. I build agent-native products and the platforms that ship them, above all **[Alloy Catalog](https://alloycatalog.com/)**: a Rust catalog and search platform for engineering data (CAD files, ERP and documents) that runs on NixOS for enterprise customers, with an MCP server so AI agents can search it too. Around it I build the rest of the stack: release and deploy pipelines, production monitoring, and the agent workflows that write and review much of the code.
 
 Most of my time goes into making shipping safe and boring: **merge-queue CI gates, zero-downtime blue-green deployments, versioned releases, and fast rollbacks**. I also run AI-assisted development at Flid, where coding agents take work from issue triage through independent review to merge, with humans setting the bar.
 
