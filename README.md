@@ -155,8 +155,8 @@ A few corners of my work, from delivery platforms and agent-native analytics to 
 
 <!--START_SECTION:activity-->
 1. 🎉 Merged PR [#7](https://github.com/Ganesh-403/portfolio-website/pull/7) in [Ganesh-403/portfolio-website](https://github.com/Ganesh-403/portfolio-website)
-2. 💪 Opened PR [#7](https://github.com/Ganesh-403/portfolio-website/pull/7) in [Ganesh-403/portfolio-website](https://github.com/Ganesh-403/portfolio-website)
-3. ❗ Opened issue [#2](https://github.com/flidai/headless-cad/issues/2) in [flidai/headless-cad](https://github.com/flidai/headless-cad)
+2. ❗ Opened issue [#2](https://github.com/flidai/headless-cad/issues/2) in [flidai/headless-cad](https://github.com/flidai/headless-cad)
+3. ❗ Opened issue [#1](https://github.com/flidai/headless-cad/issues/1) in [flidai/headless-cad](https://github.com/flidai/headless-cad)
 4. ❗ Opened issue [#1](https://github.com/flidai/headless-cad/issues/1) in [flidai/headless-cad](https://github.com/flidai/headless-cad)
 5. ❌ Closed PR [#921](https://github.com/flidai/leapview/pull/921) in [flidai/leapview](https://github.com/flidai/leapview)
 <!--END_SECTION:activity-->
