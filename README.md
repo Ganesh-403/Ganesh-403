@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Ganesh Kambli — Platform Engineer at Flid AI. Building agent-native products and the platforms that ship them." />
+<img src="./assets/hero.svg?v=2" width="100%" alt="Ganesh Kambli — Platform Engineer at Flid AI. Building agent-native products and the platforms that ship them." />
 
 <br/>
 
