@@ -7,7 +7,7 @@
 <p>
 <a href="https://flid.ai/"><img src="https://img.shields.io/badge/Platform_Engineer-Flid_AI-a78bfa?style=for-the-badge&amp;labelColor=171329" alt="Platform Engineer at Flid AI" /></a>
 <img src="https://img.shields.io/badge/Mumbai-India-67e8f9?style=for-the-badge&amp;labelColor=171329" alt="Based in Mumbai, India" />
-<a href="https://github.com/flidai/leapview"><img src="https://img.shields.io/badge/Building-LeapView-f9a8d4?style=for-the-badge&amp;labelColor=171329&amp;logo=github&amp;logoColor=white" alt="Building LeapView at Flid AI" /></a>
+<a href="https://alloycatalog.com/"><img src="https://img.shields.io/badge/Building-Alloy_Catalog-f9a8d4?style=for-the-badge&amp;labelColor=171329" alt="Building Alloy Catalog at Flid AI" /></a>
 </p>
 
 <p>
@@ -24,13 +24,13 @@
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="28%" alt="Animated illustration of a developer at work" />
 
-I'm **Ganesh**, a **Platform Engineer at [Flid AI](https://flid.ai/)** in Mumbai, India. I build agent-native products and the platforms that ship them: **[LeapView](https://github.com/flidai/leapview)**, open-source BI on Go and DuckDB, and **Alloy Catalog**, a Rust and SQLite catalog and search platform running on NixOS for enterprise customers.
+I'm **Ganesh**, a **Platform Engineer at [Flid AI](https://flid.ai/)** in Mumbai, India. I build agent-native products and the platforms that ship them, above all **[Alloy Catalog](https://alloycatalog.com/)**: a Rust catalog and search platform for engineering data (CAD files, ERP and documents) that runs on NixOS for enterprise customers, with an MCP server so AI agents can search it too. Around it I build the rest of the stack: release and deploy pipelines, production monitoring, CAD conversion, and the agent workflows that write and review much of the code.
 
 Most of my time goes into making shipping safe and boring: **merge-queue CI gates, zero-downtime blue-green deployments, versioned releases, and fast rollbacks**. I also run AI-assisted development at Flid, where coding agents take work from issue triage through independent review to merge, with humans setting the bar.
 
 - 🧠 **Current focus:** CI/CD and release engineering, blue-green deploys on NixOS, production monitoring, and agent workflows.
 - ⚡ **Core tools:** Go, Rust, NixOS, and GitHub Actions.
-- 🛠️ **Things I build:** delivery platforms, agent-native analytics, internal monitoring, local code intelligence, and honeypot infrastructure.
+- 🛠️ **Things I build:** delivery platforms, engineering-data catalogs, AI agents and MCP servers, internal monitoring, local code intelligence, and honeypot infrastructure.
 - 🔬 **Research:** 2 published papers on distributed honeypot architectures and machine learning-driven threat classification.
 - 🌱 **Community:** Project Admin & Maintainer for **ECSoC'26** and open-source contributor at **GSSoC'26**.
 - 🏆 **Achievements:** Winner, Site Craft Web Development Challenge (VAMINT Club 2025); runner-up, Prep-A-Thon Coding Competition (Technobash 2025).
@@ -41,21 +41,21 @@ Most of my time goes into making shipping safe and boring: **merge-queue CI gate
 
 ## ✨ Selected builds
 
-A few corners of my work, from delivery platforms and agent-native analytics to code intelligence, security and cloud infrastructure.
+A few corners of my work, from delivery platforms and engineering-data catalogs to code intelligence, security and cloud infrastructure.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🚀 LeapView</h3>
-<p>Open-source BI at Flid AI: governed semantic models, dashboards as code, and analytics for AI agents.</p>
-<p><code>Go</code> <code>DuckDB</code> <code>AI agents</code></p>
-<a href="https://github.com/flidai/leapview"><b>Explore the project →</b></a>
+<h3>🧩 Alloy Catalog</h3>
+<p>Flid AI's catalog and search platform for engineering data: CAD, ERP and documents in one place, with 3D previews, an MCP server for AI agents, and zero-downtime blue-green deploys on NixOS.</p>
+<p><code>Rust</code> <code>Postgres</code> <code>NixOS</code> <code>MCP</code></p>
+<a href="https://alloycatalog.com/"><b>Visit Alloy Catalog →</b></a>
 </td>
 <td width="50%" valign="top">
-<h3>🧩 Alloy Catalog</h3>
-<p>Product catalog and search platform at Flid AI, running on NixOS for enterprise customers with zero-downtime blue-green deploys.</p>
-<p><code>Rust</code> <code>SQLite</code> <code>NixOS</code></p>
-<sub>Private · in production</sub>
+<h3>🔁 cadmpeg</h3>
+<p>Open-source converter for CAD formats, used by Alloy Catalog to show 3D views of more CAD formats.</p>
+<p><code>CAD</code> <code>Conversion</code> <code>Open source</code></p>
+<a href="https://github.com/flidai/cadmpeg"><b>Explore the project →</b></a>
 </td>
 </tr>
 <tr>
