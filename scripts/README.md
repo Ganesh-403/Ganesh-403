@@ -1,6 +1,6 @@
 # Profile artwork
 
-The profile README uses `assets/hero.svg`, `assets/system-flow.svg`, and `assets/footer.svg` for its violet/cyan/pink design. Edit those three SVGs directly; they are independent of this generator. The generator retains the earlier artwork: light/dark desktop and mobile banners, an animated terminal, four project cards, and a public LeapView activity panel. The earlier artwork includes mobile variants for widths below 600px. The terminal honors reduced-motion preferences.
+The profile README uses `assets/hero-photo.svg`, `assets/system-flow.svg`, and `assets/footer.svg` for its violet/cyan/pink design. Edit those three SVGs directly; they are independent of this generator. The generator retains the earlier artwork: light/dark desktop and mobile banners, an animated terminal, four project cards, and a public LeapView activity panel. The earlier artwork includes mobile variants for widths below 600px. The terminal honors reduced-motion preferences.
 
 Edit `generate_profile.py` to change copy, colors, or layouts. Then run:
 
